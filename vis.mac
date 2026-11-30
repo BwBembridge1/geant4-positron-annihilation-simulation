@@ -10,8 +10,9 @@
 /gps/particle e+
 /gps/ene/mono 1022 keV
 /gps/pos/type Point
-/gps/pos/centre 0 0 0 mm
+/gps/pos/centre -9.9 0 -9.9 mm
 /gps/direction 0 0 3
+
 
 /vis/scene/add/trajectories smooth
 /vis/modeling/trajectories/create/drawByParticleID
@@ -19,3 +20,4 @@
 /vis/modeling/trajectories/drawByParticleID-0/set gamma green
 /vis/modeling/trajectories/drawByParticleID-0/default/setLineColour yellow
 /vis/modeling/trajectories/select drawByParticleID-0
+

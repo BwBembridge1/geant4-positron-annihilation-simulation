@@ -10,7 +10,7 @@ add_executable(GeantIV
  main.cpp
  Detector.cpp
  Generator.cpp
- SteppingAction.cpp
+ DataStream.cpp
  ActionInitialization.cpp
 )
 

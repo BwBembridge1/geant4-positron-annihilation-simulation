@@ -5,7 +5,6 @@
 
 class ActionInitialization : public G4VUserActionInitialization {
 public:
-    void Build() const override;
+    void Build() const override; 
 };
-
 #endif

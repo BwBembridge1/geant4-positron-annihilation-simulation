@@ -1,0 +1,11 @@
+tissueX 5.0
+tissueY 5.0
+tissueZ 5.0
+
+blood_contrastX 4.0
+blood_contrastY 4.0
+blood_contrastZ 4.0
+
+boneX 3.75
+boneY 3.75
+boneZ 3.75
