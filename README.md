@@ -45,7 +45,7 @@ Status:
 - Will be updated semi regularly
 
 License:
-- This projet utilizes the Geant4 software is is licensed for open source use under the Geant4 Software License, which can be found here:
+- This project utilizes the Geant4 software is is licensed for open source use under the Geant4 Software License, which can be found here:
  https://geant4.web.cern.ch/download/license.
 
  - We greatly appreciate the dedication and indivudals who contributed to the creation of Geant4. Without them this project would not have been possible.
